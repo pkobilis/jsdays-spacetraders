@@ -9,17 +9,17 @@ Baue deine erste praxisnahe App: ein Weltraum-Idle-Spiel, in dem du Flotten verw
 ## Project Setup
 
 ```sh
-pnpm install
+npm install
 ```
 
 ### Compile and Hot-Reload for Development
 
 ```sh
-pnpm dev
+npm run dev
 ```
 
 ### Type-Check, Compile and Minify for Production
 
 ```sh
-pnpm build
+npm run build
 ```
